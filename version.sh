@@ -3,7 +3,7 @@
 # --- Configuration ---
 MAJOR=2
 MINOR=3
-PATCH=13
+PATCH=15
 
 # --- Generate Date ---
 DATE=$(date +%d-%m-%Y)
